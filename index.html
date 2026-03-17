@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <style>
+    body {
+        visibility: hidden;
+    }
+    </style>
+    <script>
+    window.addEventListener('load', function() {
+        document.body.style.visibility = 'visible';
+    });
+    </script>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My-Dashboard</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/all.min.css">
+    <link rel="stylesheet" href="css/normalize.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@0,300..800;1,300..800&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="hidder"></div>
+    <div class="body">
+        <!-- header start -->
+        <div class="header">
+            <div class="logo">
+                <i class="fa-solid fa-gauge"></i>
+                <h3>dashboard</h3>
+            </div>
+            <div class="search">
+                <form class="search-content">
+                    <i class="fa-solid fa-magnifying-glass"></i>
+                    <input id="search-bar" type="search">
+                </form>
+            </div>
+            <div class="user-avatar"></div>
+            <div class="language-options">
+                <i class=" lang-key fa-solid fa-language"></i>
+                <ul class="lang-list">
+                    <li class="active">english</li>
+                    <li>arabic</li>
+                    <li>spain</li>
+                </ul>
+            </div>
+        </div>
+        <!-- header end -->
+        <!-- sidebar start -->
+        <div class="sidebar">
+            <div class="user-informaiton">
+                <div class="home ">
+                    <i class="fa-regular fa-house"></i>
+                    <h4>home</h4>
+                </div>
+                <div class="profile">
+                    <i class="fa-solid fa-circle-user"></i>
+                    <h4>profile</h4>
+                </div>
+                <div class="courses">
+                    <i class="fa-solid fa-route"></i>
+                    <h4>courses</h4>
+                </div>
+                <div class="tasks">
+                    <i class="fa-solid fa-list-check"></i>
+                    <h4>tasks</h4>
+                </div>
+            </div>
+            <div class="system-data">
+                <div class="members">
+                    <i class="fa-solid fa-people-group"></i>
+                    <h4>members</h4>
+                </div>
+                <div class="comment">
+                    <i class="fa-regular fa-comments"></i>
+                    <h4>comment</h4>
+                </div>
+                <div class="social">
+                    <i class="fa-solid fa-hashtag"></i>
+                    <h4>social</h4>
+                </div>
+            </div>
+            <div class="setting">
+                <div class="option">
+                    <i class="fa-solid fa-gear"></i>
+                    <h4>settings</h4>
+                </div>
+            </div>
+        </div>
+        <!-- sidebar end -->
+        <!-- content start -->
+        <div class="content">
+            <div class="home-page" >
+            </div>
+            <div class="profile-page">
+                <div class="profile-data">
+                    <form method="get"  class="profile-form">
+                        <div class="important-data">
+                            <div class="name">
+                                <label for="user">user name</label>
+                                <input required class="name-input" id="user" type="text">
+                            </div>
+                            <div class="pass">
+                                <label for="pass">password</label>
+                                <input required class="pass-input" id="pass" type="pass">
+                            </div>
+                            <div class="email" >
+                                <label for="email">email</label>
+                                <input required class="email-input" id="email" type="email">
+                            </div>
+                            <div class="age" >
+                                <label for="age">date birth</label>
+                                <input required class="age-input" id="age" type="date">
+                            </div> 
+                        </div>
+                        <div class="checker">
+                            <div class="state">
+                                <h4>state</h4>
+                                <select class="select-state" name="state" id="state">
+                                    <option selected value="homemaker">homemaker</option>
+                                    <option value="employed">employed</option>
+                                    <option value="unemployed">unemployed</option>
+                                    <option value="retired">retired</option>
+                                    <option value="student">student</option>
+                                </select>
+                            </div>
+                            <div class="gender">
+                                <h4>gender</h4>
+                                <select class="select-gender" name="gender" id="gender">
+                                    <option value="female">female</option>
+                                    <option selected value="male">male</option>
+                                </select>
+                            </div>
+                        </div>
+                        <!-- <div class="skills">
+                            <label for="skills">skills</label>
+                            <select name="language" id="skills">
+                                <option value="css">Css</option>
+                                <option value="javascript">javaScript</option>
+                                <option value="html">Html</option>
+                                <option value="php">PHP</option>
+                                <option value="python">Python</option>
+                                <option value="c++">C++</option>
+                                <option value="c#">C#</option>
+                                <option value="c">C</option>
+                            </select>
+                            <div class="select-viewer"></div>
+                        </div> -->
+                        <input class="enter-data" type="submit" value="Sign in">
+                    </form>
+                </div>
+                <!-- show signed-in data -->
+                <div class="hide data-show">
+                    <div class="show-content">
+                        <div class="name-show">
+                            <h4>user :</h4>
+                            <p></p>
+                        </div>
+                        <div class="gender-show">
+                            <h4>gender :</h4>
+                            <p></p>
+                        </div>
+                        <div class="state-show">
+                            <h4>state :</h4>
+                            <p></p>
+                        </div>
+                        <div class="age-show">
+                            <h4>age :</h4>
+                            <p></p>
+                        </div>
+                        <div class="email-show">
+                            <h4>email :</h4>
+                            <p></p>
+                        </div>
+                    </div>
+                    <div class="change">
+                        <button class="del">delete</button>
+                        <button class="edit">edit</button>
+                    </div>
+                </div>
+                    
+            </div>
+            <div class="courses-page">
+                <i class="fa-solid fa-route"></i>
+                <h4>courses</h4>
+            </div>
+            <div class="tasks-page">
+                <i class="fa-solid fa-list-check"></i>
+                <h4>tasks</h4>
+            </div> 
+            <div class="members-page">
+                <i class="fa-solid fa-people-group"></i>
+                <h4>members</h4>
+            </div>
+            <div class="comment-page">
+                <i class="fa-regular fa-comments"></i>
+                <h4>comment</h4>
+            </div>
+            <div class="social-page">
+                <i class="fa-solid fa-hashtag"></i>
+                <h4>social</h4>
+            </div>
+            <div class="settings-page">
+                <i class="fa-solid fa-gear"></i>
+                <h4>settings</h4>
+            </div>
+        </div>
+        <!-- content end -->
+    </div>
+    <script src="js/main.js"></script>
+</body>
+</html>
